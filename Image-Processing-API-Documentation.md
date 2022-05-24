@@ -49,31 +49,16 @@ iv.	Server performs the operations and sends the base64 format of an image as a 
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postman1.png)
 POST URL: https://localhost:44382/Upload/UploadFile 
 The first POST call will send the image to the server.
-
-> var imageUpload = {
->                 "url": "https://localhost:44382/Upload/UploadFile",
->                 "method": "POST",
->                 "timeout": 0,
->                 "processData": false,
->                 "mimeType": "multipart/form-data",
->                 "contentType": false,
->                 "data": form
->             };
+**Parameters for AJAX call:** 
+https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/ajax1.JPG
 
 https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postman2.png
 
 POST URL: https://localhost:44382/image
 The second POST call sends the combination of operations as a JSON object. The first key should be filename (The name of the GUID file that was returned in the first POST call). 
 Parameters for AJAX call:
-> var filters = {
->                 "url": "https://localhost:44382/image",
->                 "method": "POST",
->                 "timeout": 0,
->                 "headers": {
->                     "Content-Type": "application/json"
->                 },
->                 "data": GetJson(),
->             };
+https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/ajax2.JPG
+
 **JSON KEYS to perform operations:**
 https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/jsonkeys.JPG
 
