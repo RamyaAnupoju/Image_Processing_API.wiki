@@ -44,7 +44,7 @@ iv.	Server performs the operations and sends the base64 format of an image as a 
 * Reason for using Base 64: Initially I faced a problem to render an image to display it in the webpage using the absolute URL. So, I have used base64 representation of the image.
 
 # 4.	Clients
-## i.	**POSTMAN **helps developers to test the API
+## i.	**POSTMAN** helps developers to test the API
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postman1.png)
 
 POST URL: https://localhost:44382/Upload/UploadFile 
