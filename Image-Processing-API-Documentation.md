@@ -47,18 +47,21 @@ iv.	Server performs the operations and sends the base64 format of an image as a 
 # 4.	Clients
 ## i.	**POSTMAN **helps developers to test the API
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postman1.png)
+
 POST URL: https://localhost:44382/Upload/UploadFile 
 The first POST call will send the image to the server.
 **Parameters for AJAX call:** 
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/ajax1.JPG)
 
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postman2.png)
+
 POST URL: https://localhost:44382/image
 The second POST call sends the combination of operations as a JSON object. The first key should be filename (The name of the GUID file that was returned in the first POST call). 
 Parameters for AJAX call:
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/ajax2.JPG)
 
 **JSON KEYS to perform operations:**
+
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/jsonkeys.JPG)
 
 ## ii.	**Web Application** was developed for the anonymous customers to use the API
