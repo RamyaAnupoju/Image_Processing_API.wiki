@@ -68,11 +68,11 @@ The second POST call sends the combination of operations as a JSON object. The f
 * Buttons that are at the end of each row are individual filters. 
 * User can eighter apply single filter to the image or can select multiple operations to perform on an image. The final image will be displayed on the webapp.
 
-**Parameters for AJAX call:** 
+**Parameters for imageUpload AJAX call:** 
 
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/ajax1.JPG)
 
-Parameters for AJAX call:
+Parameters for filters AJAX call:
 
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/ajax2.JPG)
 
