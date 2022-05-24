@@ -12,7 +12,6 @@
 > * Rotate left
 > * Rotate right
 
-***
 
 # 2. Architecture Used: 
 ### Client Server Architecture. This architecture has 2 client-server communications
@@ -22,7 +21,6 @@
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postcall2.jpg)
 ### In the second POST call, the client sends the combination of operations that needs to be performed on the image in JSON format. The POST request is received by the controller. The controller sends the filters to processor. The “ImageSharp” API is used to transform the image. The processor transforms the image and saves it. The controller then sends the image back to the client in base64 string format.
 
-***
 
 # 3.	Solution
 i.	User uploads an image (any type of image can be uploaded). The POST request will be sent to the server with the uploaded image
@@ -43,7 +41,6 @@ iv.	Server performs the operations and sends the base64 format of an image as a 
 * By including image data within an HTML document, the browser doesn't need to make an additional web request to fetch the file, since the image is already embedded in the HTML document.
 * Reason for using Base 64: Initially I faced a problem to render an image to display it in the webpage using the absolute URL. So, I have used base64 representation of the image.
 
-***
 # 4.	Clients
 ## i.	**POSTMAN **helps developers to test the API
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postman1.png)
@@ -73,15 +70,12 @@ Parameters for AJAX call:
 * Buttons that are at the end of each row are individual filters. 
 * User can eighter apply single filter to the image or can select multiple operations to perform on an image. The final image will be displayed on the webapp.
 
-***
 
 # 5.	Future Work:
 * Background job can be added on the server side, which cleans up the saved images periodically.
 * Validations on the image can be improved (like accepting only supporting file extensions).
 * Both image upload and filters can be performed in a single POST call.
 * Client should be able to download the image
-
-***
 
 # 6.	Cloud Hosting:
 
