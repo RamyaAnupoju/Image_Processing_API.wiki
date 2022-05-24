@@ -13,4 +13,4 @@
 > * Rotate right
 
 # 2. Architecture Used: 
-     ### Client Server Architecture. This architecture has 2 client-server communications
+### Client Server Architecture. This architecture has 2 client-server communications
