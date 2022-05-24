@@ -19,6 +19,7 @@ Client Server Architecture. This architecture has 2 client-server communications
 In the first POST call client sends the image uploaded by the user to the server. The server saves the file with the GUID filename and sends the GUID file name back to the client.
 
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postcall2.jpg)
+
 In the second POST call, the client sends the combination of operations that needs to be performed on the image in JSON format. The POST request is received by the controller. The controller sends the filters to processor. The “ImageSharp” API is used to transform the image. The processor transforms the image and saves it. The controller then sends the image back to the client in base64 string format.
 
 
