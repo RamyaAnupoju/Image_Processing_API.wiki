@@ -38,10 +38,10 @@ iv.	Server performs the operations and sends the base64 format of an image as a 
 * It will be tough for any middleman to guess GUID filename and to search the file on the server side!!
 
 **Base64:**
-•	Base64 is an encoding algorithm that converts any characters, binary data, and even images or sound files into a readable string
-•	The string can be saved or transported over the network without data loss.
-•	By including image data within an HTML document, the browser doesn't need to make an additional web request to fetch the file, since the image is already embedded in the HTML document.
-•	Reason for using Base 64: Initially I faced a problem to render an image to display it in the webpage using the absolute URL. So, I have used base64 representation of the image.
+* Base64 is an encoding algorithm that converts any characters, binary data, and even images or sound files into a readable string
+* The string can be saved or transported over the network without data loss.
+* By including image data within an HTML document, the browser doesn't need to make an additional web request to fetch the file, since the image is already embedded in the HTML document.
+* Reason for using Base 64: Initially I faced a problem to render an image to display it in the webpage using the absolute URL. So, I have used base64 representation of the image.
 
 ***
 # 4.	Clients
@@ -50,30 +50,30 @@ iv.	Server performs the operations and sends the base64 format of an image as a 
 POST URL: https://localhost:44382/Upload/UploadFile 
 The first POST call will send the image to the server.
 
-var imageUpload = {
-                "url": "https://localhost:44382/Upload/UploadFile",
-                "method": "POST",
-                "timeout": 0,
-                "processData": false,
-                "mimeType": "multipart/form-data",
-                "contentType": false,
-                "data": form
-            };
+> var imageUpload = {
+>                 "url": "https://localhost:44382/Upload/UploadFile",
+>                 "method": "POST",
+>                 "timeout": 0,
+>                 "processData": false,
+>                 "mimeType": "multipart/form-data",
+>                 "contentType": false,
+>                 "data": form
+>             };
 
 https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postman2.png
 
 POST URL: https://localhost:44382/image
 The second POST call sends the combination of operations as a JSON object. The first key should be filename (The name of the GUID file that was returned in the first POST call). 
 Parameters for AJAX call:
-var filters = {
-                "url": "https://localhost:44382/image",
-                "method": "POST",
-                "timeout": 0,
-                "headers": {
-                    "Content-Type": "application/json"
-                },
-                "data": GetJson(),
-            };
+> var filters = {
+>                 "url": "https://localhost:44382/image",
+>                 "method": "POST",
+>                 "timeout": 0,
+>                 "headers": {
+>                     "Content-Type": "application/json"
+>                 },
+>                 "data": GetJson(),
+>             };
 **JSON KEYS to perform operations:**
 https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/jsonkeys.JPG
 
