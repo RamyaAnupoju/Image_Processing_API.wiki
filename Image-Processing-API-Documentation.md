@@ -30,7 +30,7 @@ ii.	Server saves the image in its local directory with GUID file name and return
 iii.	User then sends a request to the server with the combinations of operations to be performed on the image.
 iv.	Server performs the operations and sends the base64 format of an image as a response. 
 
-**GUID: **
+**GUID:**
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/guid.png)
 
 * A GUID (globally unique identifier) is a 128-bit text string that represents an identification (File name in this case).
