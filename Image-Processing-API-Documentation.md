@@ -15,7 +15,7 @@
 
 # 2. Architecture Used: 
 ### Client Server Architecture. This architecture has 2 client-server communications
-![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postcall1.jpg)
+![1000](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postcall1.jpg)
 ### In the first POST call client sends the image uploaded by the user to the server. The server saves the file with the GUID filename and sends the GUID file name back to the client.
 
 ![](https://github.com/RamyaAnupoju/Image_Processing_API/blob/main/wiki_images/postcall2.jpg)
